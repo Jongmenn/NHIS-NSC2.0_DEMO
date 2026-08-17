@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_episode_daily_count",
+  "source_file": "episode_daily_count.sas",
+  "source_blob_sha": "fb77e80121e23a959940aff306b9867d094edc0a",
+  "source_commit": "379e1f834f32fc4dbd54e57c2022d93a26a0cb0c",
+  "notes": "Full inpatient-episode consolidation + daily-count pipeline (STEP 0-7) from the repo's only script. PROC IMPORT of three restricted NHIS-NSC2.0 sample-cohort Excel workbooks (M20 claims, BND birth/death, BNC eligibility) at a hardcoded D:\\ path was replaced with inline DATALINES DATA steps carrying the exact column names/types found in the shipped .xlsx files (confirmed by opening them), populated with fabricated beneficiary IDs, dates, and ICD-10 codes -- no real patient/beneficiary data. Added a closing PROC PRINT on the final daily_count table (the original script leaves it unprinted) so the run has visible output. Logic (episode-window merge, same-day claim dedup, age/sex daily aggregation) is untouched. Confirmed against real SAS 9.4 behavior: the script's own `SELECT * FROM A LEFT JOIN B` (JK and CVD2 steps) legitimately produces a WARNING for the shared RN_INDI/PKEY columns, and a WARNING-only run correctly yields a non-zero (1) batch exit code under SAS's own SYSCC convention -- not a Jenner bug, so exit_code=1 is pinned as the correct expectation rather than papered over."
+}
