@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-08-17T18:58:00Z",
+  "_captured_run_id": "r_dfee343afb5d41fdb3e876848034cbce",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Table JK created.",
+    "NOTE: Table CVD2 created.",
+    "NOTE: Wrote CVD7 (5 rows, 41 columns).",
+    "NOTE: Wrote daily_count (5 rows, 8 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": [
+    "Variable rn_indi already exists on file WORK.JK.",
+    "Variable rn_indi already exists on file WORK.CVD2.",
+    "Variable pkey already exists on file WORK.CVD2."
+  ]}
+}

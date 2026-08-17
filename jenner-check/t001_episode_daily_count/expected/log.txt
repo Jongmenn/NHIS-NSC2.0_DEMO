@@ -1,0 +1,166 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA M20
+
+NOTE: Processing inline DATALINES (17 lines)
+
+NOTE: Read 17 rows from DATALINES.
+NOTE: Wrote M20 (17 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA BND
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote BND (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA BNC
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote BNC (10 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA M20_R
+
+
+NOTE: Read 17 rows from M20.
+NOTE: Wrote M20_R (17 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA BNC_R
+
+
+NOTE: Read 10 rows from BNC.
+NOTE: Wrote BNC_R (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+WARNING: Variable rn_indi already exists on file WORK.JK.
+NOTE: Table JK created.
+NOTE: PROC SQL statement used.
+NOTE: DATA JK
+
+
+NOTE: Read 10 rows from JK.
+NOTE: Wrote JK (10 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=JK
+
+NOTE: Read 10 rows from JK.
+NOTE: Wrote JK (10 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA CVD
+
+
+NOTE: Read 17 rows from M20_R.
+NOTE: Wrote CVD (13 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+WARNING: Variable rn_indi already exists on file WORK.CVD2.
+WARNING: Variable pkey already exists on file WORK.CVD2.
+NOTE: Table CVD2 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA CVD3
+
+
+NOTE: Read 13 rows from CVD2.
+NOTE: Wrote CVD3 (13 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CVD4
+
+
+NOTE: Read 13 rows from CVD3.
+NOTE: Wrote CVD4 (13 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=CVD4
+
+NOTE: Read 13 rows from CVD4.
+NOTE: Wrote CVD4 (13 rows, 30 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Table Z created.
+NOTE: PROC SQL statement used.
+NOTE: DATA CVD5
+
+
+NOTE: Read 13 rows from CVD4.
+NOTE: Wrote CVD5 (13 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=CVD5
+
+NOTE: Read 13 rows from CVD5.
+NOTE: Wrote CVD5 (13 rows, 30 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA CVD6
+
+
+NOTE: Read 13 rows from CVD5.
+NOTE: Read 13 rows from CVD5.
+NOTE: Wrote CVD6 (13 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=CVD6
+
+NOTE: Read 13 rows from CVD6.
+NOTE: Wrote CVD6 (13 rows, 36 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA CVD7
+
+
+NOTE: Read 13 rows from CVD6.
+NOTE: Read 13 rows from CVD6.
+NOTE: Wrote CVD7 (5 rows, 41 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dat
+
+
+NOTE: Read 5 rows from cvd7.
+NOTE: Wrote dat (5 rows, 46 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table daily_count created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=daily_count
+
+NOTE: Read 5 rows from daily_count.
+NOTE: Wrote daily_count (5 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=daily_count
+
+NOTE: PROC PRINT completed: 5 observations printed, 8 variables
